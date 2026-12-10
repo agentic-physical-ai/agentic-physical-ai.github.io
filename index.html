@@ -17,25 +17,24 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit}button{font:inherit}h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.12;letter-spacing:-.04em}h1{font-size:clamp(3.2rem,8vw,7.4rem);max-width:1050px;margin-bottom:25px}h2{font-size:clamp(2.2rem,4.8vw,4.3rem);margin-bottom:20px}h3{font-size:1.35rem;letter-spacing:-.025em}.wrap{width:min(1180px,calc(100% - 48px));margin:auto}.eyebrow{font-size:.74rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}.muted{color:var(--muted)}.pill{display:inline-block;padding:7px 12px;border:1px solid currentColor;border-radius:99px;font-size:.72rem;font-weight:750;letter-spacing:.08em;text-transform:uppercase}
 header{position:sticky;top:0;z-index:10;background:#f7f7f1ef;backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;gap:26px;min-height:72px}.brand{margin-right:auto;text-decoration:none;font-size:.94rem;line-height:1.12;font-weight:900;letter-spacing:-.035em}.brand span{display:block;color:var(--teal);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;margin-top:3px}.navlinks{display:flex;align-items:center;gap:25px}.navlinks a{font-size:.85rem;font-weight:700;text-decoration:none}.navlinks a:hover,.textlink:hover{color:var(--teal)}.navcta,.button{color:var(--ink);display:inline-flex;justify-content:center;align-items:center;gap:12px;border-radius:7px;background:var(--lime);padding:13px 18px;text-decoration:none;font-weight:800;font-size:.86rem;white-space:nowrap;transition:transform .2s,background .2s}.navcta:hover,.button:hover{transform:translateY(-2px);background:#e5f6b8}.button.secondary{background:transparent;color:#fff;border:1px solid #ffffff66}.button.secondary:hover{background:#ffffff1c}
 .hero{overflow:hidden;color:#fff;background:radial-gradient(circle at 80% 18%,#235952 0,transparent 30%),linear-gradient(135deg,#101b24 25%,#193b3a 100%);padding:92px 0 100px;position:relative}.hero:before{content:"";position:absolute;inset:0;background:url(assets/hero-topo.svg) center/cover no-repeat;opacity:.075;-webkit-mask-image:linear-gradient(90deg,transparent 18%,#000 70%);mask-image:linear-gradient(90deg,transparent 18%,#000 70%);pointer-events:none}.hero .wrap{position:relative;z-index:1}.hero .eyebrow{color:var(--lime);margin-bottom:26px}.hero h1 em{font-style:normal;color:var(--lime)}.hero .intro{font-size:clamp(1.1rem,2vw,1.42rem);line-height:1.5;max-width:680px;color:#d2dfdb;margin-bottom:34px}.actions{display:flex;flex-wrap:wrap;gap:12px}.hero-facts{display:flex;flex-wrap:wrap;gap:32px;margin-top:80px;padding-top:22px;border-top:1px solid #ffffff3b}.hero-facts div{display:grid;gap:2px}.hero-facts b{font-size:.92rem}.hero-facts small{color:#b6c9c4;font-size:.73rem;text-transform:uppercase;letter-spacing:.1em}
-section{padding:100px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:42px}.section-head>p{max-width:470px;margin-bottom:3px}.section-head h2{max-width:700px;margin-bottom:0}.section-kicker{color:var(--teal);margin-bottom:16px}.lead{font-size:1.25rem;max-width:850px;color:#384b51}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.theme{min-height:295px;padding:30px;border:1px solid var(--line);background:var(--white);display:flex;flex-direction:column}.theme .number{color:var(--teal);font-size:.79rem;font-weight:800}.theme h3{font-size:1.65rem;margin-top:50px;margin-bottom:13px}.theme p{color:var(--muted);margin-bottom:0}.scope{margin:22px 0 0;max-width:850px;padding:16px 20px;border-left:3px solid var(--teal);background:#fff;color:var(--muted);font-size:.98rem}.scope strong{color:var(--ink)}.question{margin-top:15px;background:#e9f0e8;padding:28px 32px;display:flex;justify-content:space-between;gap:35px;align-items:center}.question strong{font-size:1.25rem;letter-spacing:-.025em}.question p{max-width:650px;margin:0;color:#496058}
-.dark{background:var(--dark);color:white}.dark .section-kicker{color:var(--lime)}.dark .muted{color:#b9c8c9}.open-questions{display:grid;grid-template-columns:1fr 1fr;gap:14px}.oq{padding:24px 26px;border:1px solid #ffffff24;background:#162630;display:flex;flex-direction:column;gap:8px}.oq .qnum{color:var(--lime);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.oq h3{font-size:1.18rem;line-height:1.25;margin:0;color:#fff}.oq p{margin:0;font-size:.88rem;line-height:1.5;color:#b9c8c9}.submission{margin-top:42px;background:#1e343b;display:grid;grid-template-columns:1.35fr 1fr;gap:35px;padding:32px;border-left:4px solid var(--lime)}.submission p{margin:8px 0 0;color:#c5d2d1}.submission .note{font-size:.9rem}.claims{margin:16px 0 0;padding:14px 0 0;border-top:1px solid #ffffff22;list-style:none;display:grid;gap:8px}.claims li{font-size:.86rem;color:#dce6e4;padding-left:14px;position:relative}.claims li:before{content:"→";position:absolute;left:0;color:var(--lime)}
-.people{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.people .avatar{width:112px;height:112px}.person{background:#fff;border:1px solid var(--line);padding:24px 10px 22px;text-align:center;display:flex;flex-direction:column;align-items:center}.person h3{margin:18px 0 4px;font-size:1.12rem}.person h3 a,.organizers strong a{text-decoration:none}.person h3 a:hover,.organizers strong a:hover{color:var(--teal)}.person p{color:var(--muted);font-size:.84rem;line-height:1.45;margin:0}.person p.topic{font-size:.8rem;color:#6d7d83;margin:6px 0 16px}.person .pill{margin-top:auto;color:var(--teal);border-color:#b9d9cf;font-size:.58rem;letter-spacing:.04em;padding:5px 8px;white-space:nowrap}.panel-block{margin-top:88px;scroll-margin-top:90px}.panel-block .section-head>p{flex:none}.panel-block .person{padding:18px 10px 16px}.panel-block .people .avatar{width:92px;height:92px}.panel-block .person h3{margin-top:14px}.panel-block .person>p{margin-bottom:12px}@media(min-width:1101px){.people.cols7{grid-template-columns:repeat(7,minmax(0,1fr))}}.panel-questions{margin-top:24px;background:#fff;border:1px solid var(--line);padding:28px 30px}.panel-questions-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:16px;flex-wrap:wrap}.panel-questions-head h3{margin:0;font-size:1.25rem}.panel-questions-head a{font-size:.84rem;font-weight:750;color:var(--teal);text-decoration:none}.panel-questions-head a:hover{text-decoration:underline}.pq-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}.pq-list li{display:grid;grid-template-columns:28px 1fr;gap:8px;padding-top:12px;border-top:1px solid var(--line);font-size:.94rem;line-height:1.45}.pq-list b{color:var(--teal);font-size:.78rem;letter-spacing:.06em;padding-top:2px}.speakers-note{margin-top:20px;color:var(--muted);font-size:.89rem}.avatar{position:relative;display:grid;place-items:center;width:124px;height:124px;flex:none;border-radius:50%;overflow:hidden;background:#e2ebe4;border:1px solid var(--line);text-decoration:none}.avatar:before{content:attr(data-i);font-size:2rem;font-weight:800;letter-spacing:-.03em;color:var(--teal)}.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .25s}.avatar:hover img{transform:scale(1.05)}
+section{padding:88px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:36px}.section-head>p{max-width:470px;margin-bottom:3px}.section-head h2{max-width:700px;margin-bottom:0}.section-kicker{color:var(--teal);margin-bottom:14px}.lead{font-size:1.22rem;max-width:780px;color:#384b51}.scope{margin:18px 0 0;max-width:780px;padding:14px 18px;border-left:3px solid var(--teal);background:#fff;color:var(--muted);font-size:.95rem}.scope strong{color:var(--ink)}
+.dark{background:var(--dark);color:white}.dark .section-kicker{color:var(--lime)}.dark .muted{color:#b9c8c9}.open-questions{display:grid;grid-template-columns:1fr 1fr;gap:12px}.oq{padding:20px 22px;border:1px solid #ffffff24;background:#162630;display:flex;flex-direction:column;gap:6px}.oq .qnum{color:var(--lime);font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.oq h3{font-size:1.12rem;line-height:1.25;margin:0;color:#fff}.oq p{margin:0;font-size:.86rem;line-height:1.45;color:#b9c8c9}.submission{margin-top:34px;background:#1e343b;display:grid;grid-template-columns:1.3fr 1fr;gap:32px;padding:28px 30px;border-left:4px solid var(--lime)}.submission p{margin:8px 0 0;color:#c5d2d1;font-size:.92rem}.submission .note{font-size:.88rem}
+.people{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.people .avatar{width:112px;height:112px}.person{background:#fff;border:1px solid var(--line);padding:24px 10px 22px;text-align:center;display:flex;flex-direction:column;align-items:center}.person h3{margin:18px 0 4px;font-size:1.12rem}.person h3 a,.organizers strong a{text-decoration:none}.person h3 a:hover,.organizers strong a:hover{color:var(--teal)}.person p{color:var(--muted);font-size:.84rem;line-height:1.45;margin:0}.person p.topic{font-size:.8rem;color:#6d7d83;margin:6px 0 16px}.person .pill{margin-top:auto;color:var(--teal);border-color:#b9d9cf;font-size:.58rem;letter-spacing:.04em;padding:5px 8px;white-space:nowrap}.panel-block{margin-top:88px;scroll-margin-top:90px}.panel-block .section-head>p{flex:none}.panel-block .person{padding:18px 10px 16px}.panel-block .people .avatar{width:92px;height:92px}.panel-block .person h3{margin-top:14px}.panel-block .person>p{margin-bottom:12px}@media(min-width:1101px){.people.cols7{grid-template-columns:repeat(7,minmax(0,1fr))}}.speakers-note{margin-top:20px;color:var(--muted);font-size:.89rem}.avatar{position:relative;display:grid;place-items:center;width:124px;height:124px;flex:none;border-radius:50%;overflow:hidden;background:#e2ebe4;border:1px solid var(--line);text-decoration:none}.avatar:before{content:attr(data-i);font-size:2rem;font-weight:800;letter-spacing:-.03em;color:var(--teal)}.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .25s}.avatar:hover img{transform:scale(1.05)}
 .timeline{background:#eaf0e7}.dates{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#c9d5cb;border:1px solid #c9d5cb}.date{padding:25px;background:#f7f9f3;min-height:160px}.date b{display:block;font-size:1.12rem;margin-bottom:17px;letter-spacing:-.025em}.date span{font-size:.88rem;color:var(--muted)}.dates-note{font-size:.85rem;color:var(--muted);margin:19px 0 0}
-.schedule{display:grid;grid-template-columns:1fr 1.7fr;gap:80px}.schedule aside{position:sticky;top:110px;align-self:start}.schedule aside p{max-width:380px;color:var(--muted)}.agenda{border-top:1px solid #c9d4d1}.slot{display:grid;grid-template-columns:112px 1fr;gap:12px;border-bottom:1px solid #d7dfda;padding:16px 0}.slot time{font-weight:800;color:var(--teal);font-size:.87rem}.slot strong{font-size:.96rem}.slot small{display:block;color:var(--muted);margin-top:2px}.slot.highlight{background:#e8efe2;margin:0 -15px;padding:16px 15px}
-.panel{background:#ddefaa;padding:64px 0;scroll-margin-top:72px}.panel-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:start}.panel h2{font-size:clamp(1.9rem,3.6vw,3.1rem);max-width:520px;margin:0 0 16px}.panel .panel-desc{max-width:460px;margin:0 0 22px;color:#283d36}.slido-card{background:#fff;border:1px solid #b9cf8c;border-radius:10px;overflow:hidden;box-shadow:0 10px 28px rgba(16,27,36,.07)}.slido-frame{display:block;width:100%;height:460px;border:0}.slido-placeholder{padding:28px}.slido-placeholder h3{margin:0 0 8px;font-size:1.2rem}.slido-placeholder p{margin:0 0 18px;color:var(--muted);font-size:.93rem}.slido-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px;background:#f4f8ea;border-top:1px solid #dde7c7;font-size:.82rem;color:#3d534a}.slido-bar a{font-weight:750;color:var(--teal);text-decoration:none}.slido-bar a:hover{text-decoration:underline}.button.darkbtn{background:var(--ink);color:#fff}.button.darkbtn:hover{background:#1d3542}
-.org-head{display:flex;align-items:end;justify-content:space-between;gap:24px;flex-wrap:wrap}.org-head h2{font-size:clamp(1.9rem,3.4vw,2.8rem);margin-bottom:6px}.org-head p{margin:0;font-size:.9rem;color:var(--muted)}.contact-pill{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 16px;background:#fff;border:1px solid var(--line);border-radius:8px;font-size:.86rem;color:var(--muted)}.contact-pill strong{color:var(--ink)}.contact-pill a{color:var(--teal);font-weight:750;text-decoration:none}.contact-pill a:hover{text-decoration:underline}.organizers{display:grid;grid-template-columns:repeat(4,1fr);gap:34px 11px;margin-top:42px}.organizers div{text-align:center;display:flex;flex-direction:column;align-items:center}.organizers .avatar{margin-bottom:14px}.organizers strong,.organizers small{display:block}.organizers small{color:var(--muted);margin-top:3px;font-size:.86rem}
-.faq{background:#eaf0e7}.faqgrid{display:grid;grid-template-columns:1fr 1.5fr;gap:80px}.faq details{border-top:1px solid #bfcfc2;padding:20px 0}.faq details:last-child{border-bottom:1px solid #bfcfc2}.faq summary{cursor:pointer;font-weight:750;list-style:none;display:flex;justify-content:space-between;gap:10px}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";font-size:1.3rem;line-height:1}.faq details[open] summary:after{content:"−"}.faq details p{margin:14px 30px 0 0;color:var(--muted);font-size:.92rem}
-footer{background:var(--dark);color:#c9d5d2;padding:44px 0}.foot{display:flex;justify-content:space-between;gap:30px;align-items:start;flex-wrap:wrap}.foot strong{color:#fff}.foot small{max-width:460px}.foot a{color:var(--lime)}.visitor-map{margin-top:26px;padding-top:22px;border-top:1px solid #ffffff1c;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.visitor-map:empty{display:none}.visitor-map-label{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:#93aba7;font-weight:750}.visitor-map-widget{max-width:300px}
+.schedule-cols{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}.agenda-col h3{font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin:0 0 12px}.agenda{border-top:1px solid #c9d4d1}.slot{display:grid;grid-template-columns:72px 1fr;gap:12px;border-bottom:1px solid #d7dfda;padding:14px 0}.slot time{font-weight:800;color:var(--teal);font-size:.86rem}.slot strong{font-size:.95rem}.slot small{display:block;color:var(--muted);margin-top:2px;font-size:.86rem}.slot.highlight{background:#e8efe2;padding:14px 12px}
+.ask-box{margin-top:24px;background:#ddefaa;padding:28px 32px;display:flex;justify-content:space-between;gap:32px;align-items:center;scroll-margin-top:90px}.ask-box h3{font-size:1.5rem;margin:6px 0 8px}.ask-box p{margin:0;max-width:580px;color:#283d36;font-size:.94rem}.button.darkbtn{background:var(--ink);color:#fff}.button.darkbtn:hover{background:#1d3542}
+#organizers{border-top:1px solid var(--line)}.org-head h2{font-size:clamp(1.9rem,3.4vw,2.8rem);margin-bottom:6px}.org-head p{margin:0;font-size:.9rem;color:var(--muted)}.organizers{display:grid;grid-template-columns:repeat(4,1fr);gap:34px 11px;margin-top:42px}.organizers div{text-align:center;display:flex;flex-direction:column;align-items:center}.organizers .avatar{margin-bottom:14px}.organizers strong,.organizers small{display:block}.organizers small{color:var(--muted);margin-top:3px;font-size:.86rem}.organizers sup,.org-note sup{color:var(--teal);font-size:.75em;margin-left:2px}.org-note{margin:30px 0 0;font-size:.86rem;color:var(--muted)}.org-note a{color:var(--teal);font-weight:700;text-decoration:none}.org-note a:hover{text-decoration:underline}
+footer{background:var(--dark);color:#c9d5d2;padding:34px 0}.foot{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}.foot a{color:var(--lime);font-size:.9rem;font-weight:700;text-decoration:none}.foot a:hover{text-decoration:underline}.visitor-map{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.visitor-map-label{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:#93aba7;font-weight:750}.visitor-map-widget{width:280px;max-width:100%}
 @media(max-width:1100px){.people{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-width:850px){.navlinks{display:none}.hero{padding:70px 0}.hero-facts{margin-top:55px}.grid3{grid-template-columns:1fr 1fr}.people{grid-template-columns:repeat(3,minmax(0,1fr))}.open-questions,.pq-list,.panel-grid,.schedule,.faqgrid{grid-template-columns:1fr;gap:24px}.schedule aside{position:static}.dates,.organizers{grid-template-columns:1fr 1fr}.submission{grid-template-columns:1fr}.section-head{display:block}.section-head>p{margin-top:20px}}
-@media(max-width:600px){.wrap{width:min(100% - 34px,1180px)}section{padding:68px 0}.nav{min-height:63px}.navcta{font-size:.75rem;padding:10px}.hero h1{font-size:clamp(3rem,13vw,5rem)}.hero-facts{gap:20px}.hero-facts div{width:43%}.grid3,.dates{grid-template-columns:1fr}.people,.organizers{grid-template-columns:1fr 1fr}.avatar{width:104px;height:104px}.person{padding:20px 12px}.theme{min-height:0}.theme h3{margin-top:35px}.question,.foot{display:block}.question p{margin-top:15px}.date{min-height:0}.slot{grid-template-columns:80px 1fr}.panel{padding:44px 0}.foot>*{display:block;margin-bottom:15px}}
+@media(max-width:850px){.navlinks{display:none}.hero{padding:70px 0}.hero-facts{margin-top:55px}.people{grid-template-columns:repeat(3,minmax(0,1fr))}.open-questions,.schedule-cols{grid-template-columns:1fr;gap:28px}.ask-box{display:block}.ask-box .button{margin-top:18px}.dates,.organizers{grid-template-columns:1fr 1fr}.submission{grid-template-columns:1fr}.section-head{display:block}.section-head>p{margin-top:20px}}
+@media(max-width:600px){.wrap{width:min(100% - 34px,1180px)}section{padding:68px 0}.nav{min-height:63px}.navcta{font-size:.75rem;padding:10px}.hero h1{font-size:clamp(3rem,13vw,5rem)}.hero-facts{gap:20px}.hero-facts div{width:43%}.dates{grid-template-columns:1fr}.people,.organizers{grid-template-columns:1fr 1fr}.avatar{width:104px;height:104px}.person{padding:20px 12px}.foot{display:block}.date{min-height:0}.slot{grid-template-columns:64px 1fr}.ask-box{padding:24px 22px}.foot>*{display:block;margin-bottom:15px}}
 </style>
 </head>
 <body>
 <header>
   <nav class="nav wrap" aria-label="Main navigation">
     <a class="brand" href="#top">AGENTIC PHYSICAL AI<span>ICLR 2027 · Workshop</span></a>
-    <div class="navlinks"><a href="#about">About</a><a href="#topics">Open Questions</a><a href="#speakers">Speakers</a><a href="#panel">Panel</a><a href="#program">Program</a><a href="#ask">Ask Q&amp;A</a><a href="#dates">Dates</a></div>
+    <div class="navlinks"><a href="#about">About</a><a href="#topics">Open Questions</a><a href="#speakers">Speakers</a><a href="#panel">Panel</a><a href="#ask">Ask Q&amp;A</a><a href="#program">Program</a><a href="#dates">Dates</a></div>
     <a class="navcta" href="#contribute">Call for papers <span aria-hidden="true">↗</span></a>
   </nav>
 </header>
@@ -44,12 +43,11 @@ footer{background:var(--dark);color:#c9d5d2;padding:44px 0}.foot{display:flex;ju
     <div class="wrap">
       <div class="eyebrow">One-day, in-person workshop · ICLR 2027 · San Francisco</div>
       <h1>Agentic <em>Physical AI</em></h1>
-      <p class="intro">Agents can write code, use tools, and reason for minutes. The physical world runs in real time, pushes back, and has no undo button. What can general-purpose agents actually bring to physical action—and what must be learned from the world?</p>
+      <p class="intro">Agents can write code and reason over long horizons, while physical environments run in real time and push back. What can general-purpose agents bring to physical action?</p>
       <div class="actions"><a class="button" href="#contribute">Call for papers <span aria-hidden="true">↗</span></a><a class="button secondary" href="#ask">Submit a panel question <span aria-hidden="true">↓</span></a></div>
       <div class="hero-facts">
         <div><small>Format</small><b>One day · In person</b></div>
         <div><small>Location</small><b>San Francisco · April 29 or 30, 2027</b></div>
-        <div><small>Focus</small><b>Agents · RL · Robotics · Physical systems</b></div>
         <div><small>Venue</small><b>ICLR 2027 Workshop</b></div>
       </div>
     </div>
@@ -58,47 +56,34 @@ footer{background:var(--dark);color:#c9d5d2;padding:44px 0}.foot{display:flex;ju
   <section id="about">
     <div class="wrap">
       <div class="eyebrow section-kicker">The central question</div>
-      <h2>Pretrained, reasoned, or learned through interaction: where does physical competence come from?</h2>
-      <p class="lead">General-purpose agents now interpret observations, write programs, call tools, and act on the world. When one succeeds, it is rarely clear why. Was it pretrained knowledge, extra reasoning at decision time, a specialist controller, or experience gained through interaction? </p>
-      <p class="scope"><strong>What counts as physical?</strong> Any setting where an agent's actions change a physical process and feedback comes from the world or a physics simulator: robots and vehicles, but also energy and industrial control, laboratory automation, and other physical systems.</p>
-      <div class="grid3" style="margin-top:42px">
-        <article class="theme"><span class="number">01 / PRETRAINED</span><h3>Generalize to new tasks</h3><p>What transfers from data the agent never generated (web-scale text, images, video, code, and others’ demonstrations) to new environments, tasks, and embodiments?</p></article>
-        <article class="theme"><span class="number">02 / REASONED</span><h3>Reason before acting</h3><p>When does extra computation at decision time (planning, search, code generation, simulation) improve closed-loop decisions, with no new feedback from the world?</p></article>
-        <article class="theme"><span class="number">03 / LEARNED THROUGH INTERACTION</span><h3>Learn through interaction</h3><p>How can the agent’s own actions and their consequences revise its memory, world model, strategy, or parameters?</p></article>
-      </div>
-      <div class="question"><strong>From compelling demos to tests that explain why an agent succeeds or fails.</strong><p>We especially welcome careful comparisons, diagnostic evaluations, work in progress, and negative results.</p></div>
+      <h2>Where does physical competence come from?</h2>
+      <p class="lead">When an agent succeeds in the physical world, it is rarely clear why. Was it pretrained knowledge, extra reasoning at decision time, a specialist controller, experience gained through interaction, or something else?</p>
+      <p class="scope"><strong>What counts as physical?</strong> Robots, vehicles, energy and industrial control, wet labs, physics simulators, and agent-built physical worlds: anywhere an agent models or acts on a physical process.</p>
     </div>
   </section>
 
   <section class="dark" id="topics">
     <div class="wrap">
       <div class="section-head">
-        <div><div class="eyebrow section-kicker">Open questions &amp; call for papers</div><h2>The debates we want on stage.</h2></div>
-        <p class="muted">We bring together language and coding agents, multimodal learning, RL, robotics, autonomous driving, simulation, and ML for physical systems—asking for evidence that settles claims, not just demos.</p>
+        <div><div class="eyebrow section-kicker">Open questions &amp; call for papers</div><h2>Open questions we want to discuss.</h2></div>
+        <p class="muted">We welcome work that tests clear hypotheses through ablations, scaling studies, and failure analyses, rather than demos alone.</p>
       </div>
       <div class="open-questions" aria-label="Workshop open questions and topics">
-        <article class="oq"><span class="qnum">Q1 · Foundations</span><h3>What actually is Physical AI?</h3><p>Is it a genuinely new paradigm beyond robotics and control, or a rebranding—and what fundamentally changes when a general-purpose agent enters the physical loop?</p></article>
-        <article class="oq"><span class="qnum">Q2 · Attribution</span><h3>Where does physical competence come from?</h3><p>Disentangling pretraining, inference-time reasoning, specialist controllers, and closed-loop interaction through ablations, scaling laws, and held-out evaluations.</p></article>
-        <article class="oq"><span class="qnum">Q3 · Real-Time Reasoning</span><h3>What does “reasoning” mean at 50 Hz?</h3><p>Test-time compute, planning, search, and executable action abstractions when the world does not pause for chain-of-thought.</p></article>
-        <article class="oq"><span class="qnum">Q4 · Architecture</span><h3>Orchestrator or embodied brain?</h3><p>High-level coding and tool-use agents calling classical or learned controllers versus unified end-to-end vision–language–action policies.</p></article>
-        <article class="oq"><span class="qnum">Q5 · Simulation &amp; Models</span><h3>World models vs. physics engines vs. reality?</h3><p>Can generative video and agent-built world models replace physics simulators and real rollouts—or do they hallucinate the exact edge cases (contact, friction, rare failures) that matter?</p></article>
-        <article class="oq"><span class="qnum">Q6 · Safety &amp; Recovery</span><h3>How do agents act when you can’t Ctrl+Z?</h3><p>Grounding, uncertainty quantification, safety margins, robustness, and online recovery when mistakes break hardware or carry irreversible physical cost.</p></article>
-        <article class="oq"><span class="qnum">Q7 · Data &amp; Interaction</span><h3>Is real-world interaction fundamentally irreducible?</h3><p>Can web-scale video, synthetic data, and simulation cross the last mile of physical transfer across tasks and embodiments, or is active embodied experience irreplaceable?</p></article>
-        <article class="oq"><span class="qnum">Q8 · Beyond Tabletops</span><h3>Where is Physical AI outside pick-and-place?</h3><p>What breaks when agentic systems operate autonomous fleets, wet-lab automation, energy grids, manufacturing plants, and other complex physical processes?</p></article>
+        <article class="oq"><span class="qnum">Q1 · Foundations</span><h3>What is Agentic Physical AI?</h3><p>Is it a distinct direction beyond robotics and control, or mostly new terminology? What really changes when a general agent enters the loop?</p></article>
+        <article class="oq"><span class="qnum">Q2 · Real-Time Reasoning</span><h3>What does “reasoning” mean at 50 Hz?</h3><p>How can test-time compute, planning, and code generation help when the world does not wait for chain-of-thought?</p></article>
+        <article class="oq"><span class="qnum">Q3 · Architecture</span><h3>Orchestrator or embodied brain?</h3><p>Should agents stay high-level and call specialist controllers, or should perception, reasoning, and control be trained end to end?</p></article>
+        <article class="oq"><span class="qnum">Q4 · World Models &amp; Simulation</span><h3>Can agents build or simulate the worlds they act in?</h3><p>When do generative world models and agent-built simulations help, and where do they fail on contact, friction, and real-world transfer?</p></article>
+        <article class="oq"><span class="qnum">Q5 · Safety &amp; Recovery</span><h3>How do agents act when mistakes are irreversible?</h3><p>Grounding, uncertainty, safety margins, and recovery when you cannot simply reset or undo a physical action.</p></article>
+        <article class="oq"><span class="qnum">Q6 · Beyond Tabletops</span><h3>What lies beyond tabletop manipulation?</h3><p>Autonomous fleets, wet-lab automation, energy grids, factories, and other real-world physical systems.</p></article>
       </div>
       <div class="submission" id="contribute">
         <div>
           <div class="eyebrow" style="color:var(--lime)">Call for papers</div>
-          <h3 style="font-size:1.7rem;margin:12px 0">Bring a question worth testing—or a bet worth falsifying.</h3>
-          <p>Non-archival research papers up to 8 pages and short papers of 2–4 pages (excluding references and appendices). Physical systems and simulation are both welcome; hardware is not required. Negative results and failure-mode analyses—including when adding an agentic loop makes a physical system worse—are explicitly encouraged.</p>
-          <p><strong style="color:#fff">Position papers &amp; testable claims.</strong> Submit to the short-paper track. State a sharp, falsifiable claim about physical AI and propose the experiment that would settle it—for example:</p>
-          <ul class="claims">
-            <li>“Code-writing agents over classical controllers outperform end-to-end VLAs on out-of-distribution physical tasks.”</li>
-            <li>“Generative world models will not replace analytical physics simulators for contact-rich control within five years.”</li>
-            <li>“Test-time reasoning yields diminishing returns compared to equal compute spent on closed-loop interaction.”</li>
-          </ul>
+          <h3 style="font-size:1.55rem;margin:10px 0">Bring a question worth testing.</h3>
+          <p><strong style="color:#fff">Tracks:</strong> Non-archival research papers (up to 8 pages) and short or position papers (2–4 pages), excluding references. Simulation, negative results, and failure analyses are welcome; hardware is not required.</p>
+          <p><strong style="color:#fff">Position papers:</strong> Take a stand on any of the open questions above. State a testable claim (for example, <em>“code agents calling classical controllers beat end-to-end VLAs out of distribution”</em>) and describe an experiment that could support or refute it.</p>
         </div>
-        <div class="note"><strong>Review and AI-use policy</strong><p>Submissions are anonymous (double-blind), with at least two reviews and conflict-aware assignments. AI assistance is permitted with disclosure of substantive use; authors remain fully responsible for originality and accuracy. Short papers, including position papers, must be primarily human-authored. Submission link and formatting instructions will be posted here when OpenReview opens.</p></div>
+        <div class="note"><strong>Review &amp; AI policy</strong><p>Submissions are double-blind, with at least two conflict-aware reviews. Substantive AI assistance must be disclosed, and authors remain responsible for accuracy. Short and position papers must be primarily human-authored. The OpenReview link will be posted here when submissions open.</p></div>
       </div>
     </div>
   </section>
@@ -116,7 +101,7 @@ footer{background:var(--dark);color:#c9d5d2;padding:44px 0}.foot{display:flex;ju
         <article class="person"><a class="avatar" href="https://sherryy.github.io/" target="_blank" rel="noopener" data-i="SY"><img src="photos/sherry-yang.jpg" alt="Sherry Yang" loading="lazy" onerror="this.remove()"></a><h3><a href="https://sherryy.github.io/" target="_blank" rel="noopener">Sherry Yang</a></h3><p>NYU &amp; Google DeepMind</p><p class="topic">Generative world models and RL</p><span class="pill">Confirmed</span></article>
       </div>
       <div id="panel" class="panel-block">
-        <div class="section-head"><div><div class="eyebrow section-kicker">Panel debate</div><h2>Where does physical competence come from?</h2></div><p class="muted">Moderated by Ken Goldberg · Open audience Q&amp;A via Slido.</p></div>
+        <div class="section-head"><div><div class="eyebrow section-kicker">Panel debate</div><h2>What is Agentic Physical AI?</h2></div><p class="muted">Moderated by Ken Goldberg · Audience questions welcome ahead of the workshop.</p></div>
         <div class="people">
           <article class="person"><a class="avatar" href="https://goldberg.berkeley.edu/" target="_blank" rel="noopener" data-i="KG"><img src="photos/ken-goldberg.jpg" alt="Ken Goldberg" loading="lazy" onerror="this.remove()"></a><h3><a href="https://goldberg.berkeley.edu/" target="_blank" rel="noopener">Ken Goldberg</a></h3><p>UC Berkeley</p><span class="pill">Moderator</span></article>
           <article class="person"><a class="avatar" href="https://people.csail.mit.edu/lpk/" target="_blank" rel="noopener" data-i="LK"><img src="photos/leslie-kaelbling.jpg" alt="Leslie Pack Kaelbling" loading="lazy" onerror="this.remove()"></a><h3><a href="https://people.csail.mit.edu/lpk/" target="_blank" rel="noopener">Leslie Pack Kaelbling</a></h3><p>MIT</p><span class="pill">Tentative</span></article>
@@ -125,19 +110,13 @@ footer{background:var(--dark);color:#c9d5d2;padding:44px 0}.foot{display:flex;ju
           <article class="person"><a class="avatar" href="https://thoth.inrialpes.fr/~schmid/" target="_blank" rel="noopener" data-i="CS"><img src="photos/cordelia-schmid.jpg" alt="Cordelia Schmid" loading="lazy" onerror="this.remove()"></a><h3><a href="https://thoth.inrialpes.fr/~schmid/" target="_blank" rel="noopener">Cordelia Schmid</a></h3><p>Inria</p><span class="pill">Confirmed</span></article>
           <article class="person"><a class="avatar" href="https://boleizhou.github.io/" target="_blank" rel="noopener" data-i="BZ"><img src="photos/bolei-zhou.jpg" alt="Bolei Zhou" loading="lazy" onerror="this.remove()"></a><h3><a href="https://boleizhou.github.io/" target="_blank" rel="noopener">Bolei Zhou</a></h3><p>UCLA</p><span class="pill">Confirmed</span></article>
         </div>
-        <div class="panel-questions">
-          <div class="panel-questions-head">
-            <h3>Questions on the table</h3>
-            <a href="#ask">Add or upvote a question on Slido ↓</a>
+        <div class="ask-box" id="ask">
+          <div>
+            <div class="eyebrow">Audience Q&amp;A</div>
+            <h3>What should we ask the speakers and panel?</h3>
+            <p>Submit a question ahead of the workshop (no login required). We will select community questions to discuss during the session.</p>
           </div>
-          <ol class="pq-list">
-            <li><b>01</b><span>What actually is “Physical AI”—and is making it “agentic” a real breakthrough or just extra latency?</span></li>
-            <li><b>02</b><span>Where does physical competence come from: pretraining, inference-time reasoning, interaction, or better controllers?</span></li>
-            <li><b>03</b><span>Will end-to-end policies absorb structured planning, or will agents remain orchestrators over specialist controllers?</span></li>
-            <li><b>04</b><span>Can generative world models replace analytical physics simulators and real rollouts for contact-rich tasks?</span></li>
-            <li><b>05</b><span>What does “reasoning” mean in closed-loop physical control—and what experiment would prove an agent is really doing it?</span></li>
-            <li><b>06</b><span>What is one physical-AI demo everyone is excited about that you suspect is a dead end?</span></li>
-          </ol>
+          <a class="button darkbtn" href="https://docs.google.com/forms/d/e/1FAIpQLScbMvVFKaa11-SlKdsronhmkntSO-mxVTXSB9rvlnCDpa1M-g/viewform" target="_blank" rel="noopener">Submit a question ↗</a>
         </div>
       </div>
     </div>
@@ -158,43 +137,34 @@ footer{background:var(--dark);color:#c9d5d2;padding:44px 0}.foot{display:flex;ju
   </section>
 
   <section id="program">
-    <div class="wrap schedule">
-      <aside><div class="eyebrow section-kicker">Program overview</div><h2>A day built for debate and exchange.</h2><p>The morning asks what general-purpose agents bring to physical tasks and what reasoning adds. The afternoon asks what must be learned through interaction, and how we know it generalizes. Seven invited talks, contributed spotlights, two poster sessions, and an open-question panel. Topics and times may evolve.</p></aside>
-      <div class="agenda">
-        <div class="slot"><time>08:30</time><div><strong>Welcome and opening remarks</strong><small>Ken Goldberg, organizer</small></div></div>
-        <div class="slot"><time>08:40</time><div><strong>From general-purpose agents to physical action</strong><small>Qiuyue Wang</small></div></div>
-        <div class="slot"><time>09:10</time><div><strong>What transfers from vision–language pretraining to embodied action?</strong><small>Qi Wu</small></div></div>
-        <div class="slot"><time>09:40</time><div><strong>Reasoning-based AI systems</strong><small>Daniel Khashabi</small></div></div>
-        <div class="slot"><time>10:10</time><div><strong>Foundation models for agentic autonomous systems</strong><small>Marco Pavone</small></div></div>
-        <div class="slot"><time>10:40</time><div><strong>Contributed spotlights A</strong></div></div>
-        <div class="slot highlight"><time>11:10</time><div><strong>Poster session A and coffee</strong></div></div>
-        <div class="slot"><time>12:00</time><div><strong>Lunch and informal exchange</strong></div></div>
-        <div class="slot"><time>13:00</time><div><strong>Learning to act through generative world models as simulators</strong><small>Sherry Yang</small></div></div>
-        <div class="slot"><time>13:30</time><div><strong>Learning from sensorimotor experience</strong><small>Jitendra Malik</small></div></div>
-        <div class="slot"><time>14:00</time><div><strong>Safety and robustness for physical agents</strong><small>Anirudha Majumdar</small></div></div>
-        <div class="slot"><time>14:30</time><div><strong>Contributed spotlights B</strong></div></div>
-        <div class="slot highlight"><time>15:00</time><div><strong>Poster session B and coffee</strong></div></div>
-        <div class="slot"><time>16:00</time><div><strong>Panel debate</strong><small>What is Physical AI, and where does physical competence come from? Moderated by Ken Goldberg</small></div></div>
-        <div class="slot"><time>16:50</time><div><strong>Synthesis and closing</strong></div></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="panel" id="ask">
-    <div class="wrap panel-grid">
-      <div>
-        <div class="eyebrow" style="margin-bottom:12px">Audience Q&amp;A · Slido</div>
-        <h2>What should we ask the speakers &amp; panel?</h2>
-        <p class="panel-desc">Help shape the discussion before and during the workshop. Submit open questions—about what Physical AI really is, where competence comes from, or what the field is getting wrong—and upvote the ones you want debated on stage.</p>
-        <div class="actions" id="slido-actions">
-          <a class="button darkbtn" href="mailto:yu.zeng@tri.global?subject=Question%20for%20Agentic%20Physical%20AI%20Panel">Suggest a question by email ↗</a>
+    <div class="wrap">
+      <div class="eyebrow section-kicker">Program</div>
+      <h2 style="margin-bottom:32px">Schedule</h2>
+      <div class="schedule-cols">
+        <div class="agenda-col">
+          <h3>Morning</h3>
+          <div class="agenda">
+            <div class="slot"><time>08:30</time><div><strong>Welcome and opening remarks</strong><small>Ken Goldberg, organizer</small></div></div>
+            <div class="slot"><time>08:40</time><div><strong>From general-purpose agents to physical action</strong><small>Qiuyue Wang</small></div></div>
+            <div class="slot"><time>09:10</time><div><strong>What transfers from vision–language pretraining to embodied action?</strong><small>Qi Wu</small></div></div>
+            <div class="slot"><time>09:40</time><div><strong>Reasoning-based AI systems</strong><small>Daniel Khashabi</small></div></div>
+            <div class="slot"><time>10:10</time><div><strong>Foundation models for agentic autonomous systems</strong><small>Marco Pavone</small></div></div>
+            <div class="slot"><time>10:40</time><div><strong>Contributed spotlights A</strong></div></div>
+            <div class="slot highlight"><time>11:10</time><div><strong>Poster session A and coffee</strong></div></div>
+            <div class="slot"><time>12:00</time><div><strong>Lunch and informal exchange</strong></div></div>
+          </div>
         </div>
-      </div>
-      <div class="slido-card" id="slido-card">
-        <div class="slido-placeholder">
-          <h3>Slido Q&amp;A board</h3>
-          <p>Live question submission and upvoting will appear right here once the workshop Slido room is linked. Until then, send questions directly to the organizers and we will seed them on the board.</p>
-          <span class="pill" style="color:var(--teal);border-color:#b9d9cf">Slido room opening soon</span>
+        <div class="agenda-col">
+          <h3>Afternoon</h3>
+          <div class="agenda">
+            <div class="slot"><time>13:00</time><div><strong>Learning to act through generative world models as simulators</strong><small>Sherry Yang</small></div></div>
+            <div class="slot"><time>13:30</time><div><strong>Learning from sensorimotor experience</strong><small>Jitendra Malik</small></div></div>
+            <div class="slot"><time>14:00</time><div><strong>Safety and robustness for physical agents</strong><small>Anirudha Majumdar</small></div></div>
+            <div class="slot"><time>14:30</time><div><strong>Contributed spotlights B</strong></div></div>
+            <div class="slot highlight"><time>15:00</time><div><strong>Poster session B and coffee</strong></div></div>
+            <div class="slot"><time>16:00</time><div><strong>Panel debate</strong><small>What is Agentic Physical AI, and where does physical competence come from? Moderated by Ken Goldberg</small></div></div>
+            <div class="slot"><time>16:50</time><div><strong>Synthesis and closing</strong></div></div>
+          </div>
         </div>
       </div>
     </div>
@@ -203,12 +173,9 @@ footer{background:var(--dark);color:#c9d5d2;padding:44px 0}.foot{display:flex;ju
   <section id="organizers">
     <div class="wrap">
       <div class="org-head">
-        <div>
-          <div class="eyebrow section-kicker">Organizing team</div>
-          <h2>Organizers</h2>
-          <p>Listed alphabetically by last name.</p>
-        </div>
-        <div class="contact-pill"><strong>Primary contact:</strong> Yu Zeng · <a href="mailto:yu.zeng@tri.global">yu.zeng@tri.global</a></div>
+        <div class="eyebrow section-kicker">Organizing team</div>
+        <h2>Organizers</h2>
+        <p>Listed alphabetically by last name.</p>
       </div>
       <div class="organizers">
         <div><a class="avatar" href="https://cancui19.github.io/" target="_blank" rel="noopener" data-i="CC"><img src="photos/can-cui.jpg" alt="Can Cui" loading="lazy" onerror="this.remove()"></a><strong><a href="https://cancui19.github.io/" target="_blank" rel="noopener">Can Cui</a></strong><small>Bosch Research</small></div>
@@ -217,65 +184,23 @@ footer{background:var(--dark);color:#c9d5d2;padding:44px 0}.foot{display:flex;ju
         <div><a class="avatar" href="https://rowanmcallister.github.io/" target="_blank" rel="noopener" data-i="RM"><img src="photos/rowan-mcallister.jpg" alt="Rowan McAllister" loading="lazy" onerror="this.remove()"></a><strong><a href="https://rowanmcallister.github.io/" target="_blank" rel="noopener">Rowan McAllister</a></strong><small>TRI</small></div>
         <div><a class="avatar" href="https://weiyana.github.io/" target="_blank" rel="noopener" data-i="YW"><img src="photos/yana-wei.jpg" alt="Yana Wei" loading="lazy" onerror="this.remove()"></a><strong><a href="https://weiyana.github.io/" target="_blank" rel="noopener">Yana Wei</a></strong><small>Johns Hopkins University</small></div>
         <div><a class="avatar" href="https://colorfulfuture.github.io/" target="_blank" rel="noopener" data-i="YX"><img src="photos/yi-xu.jpg" alt="Yi Xu" loading="lazy" onerror="this.remove()"></a><strong><a href="https://colorfulfuture.github.io/" target="_blank" rel="noopener">Yi Xu</a></strong><small>Bosch Research</small></div>
-        <div><a class="avatar" href="https://zengxianyu.github.io/" target="_blank" rel="noopener" data-i="YZ"><img src="photos/yu-zeng.jpg" alt="Yu Zeng" loading="lazy" onerror="this.remove()"></a><strong><a href="https://zengxianyu.github.io/" target="_blank" rel="noopener">Yu Zeng</a></strong><small>TRI</small></div>
+        <div><a class="avatar" href="https://zengxianyu.github.io/" target="_blank" rel="noopener" data-i="YZ"><img src="photos/yu-zeng.jpg" alt="Yu Zeng" loading="lazy" onerror="this.remove()"></a><strong><a href="https://zengxianyu.github.io/" target="_blank" rel="noopener">Yu Zeng</a><sup>*</sup></strong><small>TRI</small></div>
         <div><a class="avatar" href="https://cheng-zhang.org/" target="_blank" rel="noopener" data-i="CZ"><img src="photos/cheng-zhang.jpg" alt="Cheng Zhang" loading="lazy" onerror="this.remove()"></a><strong><a href="https://cheng-zhang.org/" target="_blank" rel="noopener">Cheng Zhang</a></strong><small>Ellison Institute of Technology, Oxford</small></div>
       </div>
-    </div>
-  </section>
-
-  <section class="faq">
-    <div class="wrap faqgrid">
-      <div><div class="eyebrow section-kicker">Practical details</div><h2>Good to know.</h2></div>
-      <div>
-        <details><summary>Do I need access to a robot?</summary><p>No. We welcome simulation-only work alongside work on physical systems.</p></details>
-        <details><summary>Is my work in scope if it isn’t robotics?</summary><p>Yes, if an agent acts on a physical process (for example, energy or industrial control, autonomous vehicles, or laboratory automation) and the paper addresses transfer, reasoning, or learning from interaction. Application results alone are out of scope.</p></details>
-        <details><summary>What should a position paper include?</summary><p>A clear, falsifiable claim about physical AI or where physical competence comes from (pretraining, inference-time reasoning, controllers, or interaction) and a concrete experiment that could support or refute it. Submit it to the 2–4 page short-paper track.</p></details>
-        <details><summary>Are work in progress and negative results welcome?</summary><p>Yes. Methods, theory, diagnostic evaluations, negative results, failure analyses, position papers, and ongoing research are all within scope.</p></details>
-        <details><summary>Will papers be archival?</summary><p>No. Both the research and short-paper tracks are non-archival. Final submission instructions will be published with the OpenReview link.</p></details>
-        <details><summary>What if an accepted contributor cannot attend?</summary><p>We will accommodate exceptional circumstances, such as visa issues, by displaying a poster on the contributor’s behalf and, with permission, hosting a prerecorded presentation.</p></details>
-      </div>
+      <p class="org-note"><sup>*</sup> Primary contact: <a href="mailto:yu.zeng@tri.global">yu.zeng@tri.global</a></p>
     </div>
   </section>
 </main>
 <footer>
-  <div class="wrap">
-    <div class="foot">
-      <div><strong>Agentic Physical AI</strong><br><small>Generalization, reasoning, and learning through interaction.</small></div>
-      <small>ICLR 2027 Workshop · San Francisco, April 29 or 30, 2027. Program details and dates may be updated as the conference schedule is finalized.</small>
-      <a href="#top">Back to top ↑</a>
-    </div>
-    <!-- VISITOR LOCATION MAP TRACKER (optional visible world map):
-         Register https://agentic-physical-ai.github.io at https://clustrmaps.com or https://mapmyvisitors.com,
-         then uncomment the block below and paste your embed <script> inside .visitor-map-widget.
+  <div class="wrap foot">
     <div class="visitor-map">
       <span class="visitor-map-label">Visitors around the world</span>
       <div class="visitor-map-widget">
-        PASTE CLUSTRMAPS OR MAPMYVISITORS SCRIPT HERE
+        <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=VtGN0hzmK3kYZ1ag1RMbDojPOaewg-o6jWX-v33Euj8&cl=ffffff&w=a"></script>
       </div>
     </div>
-    -->
+    <a href="#top">Back to top ↑</a>
   </div>
 </footer>
-<script>
-// SLIDO CONFIGURATION:
-// 1. Create an event at https://www.slido.com (free Basic plan includes unlimited Q&A).
-// 2. Copy the participant link (e.g. "https://app.sli.do/event/AbCdEfGh123456") and paste it below.
-const SLIDO_EVENT_URL = "";
-
-(function () {
-  if (!SLIDO_EVENT_URL) return;
-  const card = document.getElementById("slido-card");
-  const actions = document.getElementById("slido-actions");
-  if (card) {
-    card.innerHTML =
-      '<iframe class="slido-frame" src="' + SLIDO_EVENT_URL + '" title="Agentic Physical AI Workshop Slido Q&A" allow="clipboard-write"></iframe>' +
-      '<div class="slido-bar"><span>Live audience Q&amp;A powered by Slido</span><a href="' + SLIDO_EVENT_URL + '" target="_blank" rel="noopener">Open in new tab ↗</a></div>';
-  }
-  if (actions) {
-    actions.innerHTML =
-      '<a class="button darkbtn" href="' + SLIDO_EVENT_URL + '" target="_blank" rel="noopener">Open Slido Q&amp;A ↗</a>';
-  }
-})();
-</script>
 </body>
 </html>
